@@ -1,0 +1,26 @@
+{
+  "name": "mini_challenge_part_2",
+  "version": "1.0.0",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tansanchian/arbitrage-mini-challenge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tansanchian/arbitrage-mini-challenge/issues"
+  },
+  "homepage": "https://github.com/tansanchian/arbitrage-mini-challenge#readme",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.6",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.1.11"
+  }
+}
