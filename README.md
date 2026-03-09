@@ -17,8 +17,3 @@ It fetches current reserves from each Uniswap V2-style pool, recomputes the swap
 - the pool-token mapping is wrong
 - the cycle is not profitable
 - the final output is below `minOut`
-
-## Install
-```bash
-npm init -y
-npm install --save-dev hardhat @nomicfoundation/hardhat-ethers ethers
